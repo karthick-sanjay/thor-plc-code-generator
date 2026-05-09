@@ -1,0 +1,37 @@
+{
+  "folders": [
+    { "name": "THOR AI Root", "path": "." },
+    { "name": "Client (React)", "path": "./client" },
+    { "name": "Server (Node)", "path": "./server" }
+  ],
+  "settings": {
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2,
+    "terminal.integrated.defaultProfile.windows": "Command Prompt",
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/.git": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "esbenp.prettier-vscode",
+      "dbaeumer.vscode-eslint",
+      "christian-kohler.path-intellisense",
+      "bradlc.vscode-tailwindcss"
+    ]
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Start Server",
+        "type": "node",
+        "request": "launch",
+        "program": "${workspaceFolder}/server/index.js",
+        "envFile": "${workspaceFolder}/server/.env",
+        "console": "integratedTerminal"
+      }
+    ]
+  }
+}
